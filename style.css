@@ -1,6 +1,13 @@
 body{
     background-color: #4b4b4b;
 }
+img {
+    display: block;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px;
+}
 button{
     background-color: #2f2f2f;
     font-size: 40px;
