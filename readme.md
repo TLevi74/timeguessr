@@ -1,6 +1,16 @@
 # TimeGuessr
 
-A simple guessing game where you have to choose which of two world events happened first in time. It is that simple.
+This is a small guessing game I made using HTML, CSS and JavaScript. The idea is that you get two random world events and have to choose which one happened first.
+
+I started by making the basic page and adding the 200 events, which are from 1976 to 2026. After that I worked on the JavaScript so the events would be random and the game could check if the answer was right.
+
+One of the harder parts was getting the scoring to work properly. I wanted it to show the correct guesses out of the total guesses, as well as the percentage.
+
+For the styling, I kept it pretty simple and used CSS to make the buttons, headings and layout look better without adding loads of unnecessary stuff.
+
+I also had to go back through some of the events and fix information that was wrong.
+
+Overall, I’m happy with how it turned out. It’s a simple project, but it does what I wanted it to do and was good practice for using JavaScript with HTML and CSS.
 
 ![TimeGuessr screenshot](screenshot.png)
 
@@ -17,21 +27,6 @@ A simple guessing game where you have to choose which of two world events happen
 3. Check if your answer was correct.
 4. Press **Next** to get another question.
 5. Your score and percentage are shown as you play on the top.
-
-## Features
-
-* 200 world events
-* Events from 1976–2026
-* Random questions
-* Score tracking
-* Percentage tracking
-* Simple design
-
-## Technologies used
-
-* HTML
-* CSS
-* JavaScript
 
 ## Files
 
