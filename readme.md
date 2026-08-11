@@ -1,4 +1,4 @@
-# Which Happened First?
+# TimeGuessr
 
 A simple guessing game where you have to choose which of two world events happened first in time. It is that simple.
 
