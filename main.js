@@ -5,14 +5,20 @@ var image2 = document.getElementById("image2");
 var option1;
 var option2;
 var events = [];
+var nextButton = document.getElementById("next");
 
 function getImageUrl() {
     return `https://picsum.photos/600/400?random=${Math.random()}`;
 }
 
 function populateOptions() {
-    const option1 = Math.floor(Math.random() * events.length);
-    const option2 = Math.floor(Math.random() * events.length);
+    button2.style.backgroundColor = "#2f2f2f";
+    button1.style.backgroundColor = "#2f2f2f";
+
+    document.getElementById("next").style.display='none';
+    
+    option1 = Math.floor(Math.random() * events.length);
+    option2 = Math.floor(Math.random() * (events.length - 1) + (option1 + 1)) % events.length;
 
     button1.textContent = events[option1].description;
     button2.textContent = events[option2].description;
@@ -29,3 +35,29 @@ fetch("events.json")
         events = data;
         populateOptions();
     });
+
+button1.addEventListener("click", function () {
+    button1.textContent = events[option1].description + " " + events[option1].exact_date;
+    button2.textContent = events[option2].description + " " + events[option2].exact_date;
+    document.getElementById("next").style.display='block';
+    if(events[option1].rank < events[option2].rank){
+        button1.style.backgroundColor = "green";
+    }else{
+        button1.style.backgroundColor = "red";
+    }
+});
+
+button2.addEventListener("click", function () {
+    button1.textContent = events[option1].description + " " + events[option1].exact_date;
+    button2.textContent = events[option2].description + " " + events[option2].exact_date;
+    document.getElementById("next").style.display='block';
+    if(events[option2].rank < events[option1].rank){
+        button2.style.backgroundColor = "green";
+    }else{
+        button2.style.backgroundColor = "red";
+    }
+});
+
+nextButton.addEventListener("click", function () {
+    populateOptions();
+});
